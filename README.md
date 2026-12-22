@@ -37,7 +37,7 @@ M. Tang, A. Cozma, K. Georgiou, H. Qi · *NeurIPS 2023* · [paper](https://paper
 A masked autoencoder that learns consistent representations across image scales for remote sensing imagery.
 
 **Semantic Segmentation in Aerial Imagery Using Multi-Level Contrastive Learning with Local Consistency**
-M. Tang, K. Georgiou, H. Qi, et al. · *WACV 2023*
+M. Tang, K. Georgiou, H. Qi, et al. · *WACV 2023* · [paper](https://openaccess.thecvf.com/content/WACV2023/html/Tang_Semantic_Segmentation_in_Aerial_Imagery_Using_Multi-Level_Contrastive_Learning_With_WACV_2023_paper.html)
 
 <details>
 <summary><b>Earlier work: hyperspectral unmixing and remote sensing</b></summary>
