@@ -33,7 +33,7 @@ K. Georgiou, M. Tang, H. Qi · *ECCV 2026* · [paper](https://doi.org/10.1007/97
 Reuses Soft Mixture-of-Experts dispatch weights as per-patch loss coefficients, so each patch weighs the training objectives by its own content.
 
 **Cross-Scale MAE: A Tale of Multiscale Exploitation in Remote Sensing**
-M. Tang, A. Cozma, K. Georgiou, H. Qi · *NeurIPS 2023* · [code](https://github.com/aicip/Cross-Scale-MAE)
+M. Tang, A. Cozma, K. Georgiou, H. Qi · *NeurIPS 2023* · [paper](https://papers.nips.cc/paper_files/paper/2023/hash/3fadcbd0437f4717723ff3f6f7216800-Abstract-Conference.html) · [arXiv](https://arxiv.org/abs/2401.15855) · [code](https://github.com/aicip/Cross-Scale-MAE)
 A masked autoencoder that learns consistent representations across image scales for remote sensing imagery.
 
 **Semantic Segmentation in Aerial Imagery Using Multi-Level Contrastive Learning with Local Consistency**
