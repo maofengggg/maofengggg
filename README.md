@@ -1,5 +1,7 @@
 ## Hi, I'm Maofeng Tang 👋
 
+🌐 **Website:** [maofengggg.github.io](https://maofengggg.github.io)
+
 I'm a postdoctoral researcher at the **University of Tennessee, Knoxville** (advisor: Dr. Hairong Qi), working on computer vision and generative modeling. I received my Ph.D. in Computer Engineering from UTK in 2026, after an M.S. in Remote Sensing (University of Chinese Academy of Sciences) and a B.S. in Geodesy and Geomatics (Wuhan University).
 
 My path runs from hyperspectral unmixing, through self-supervised learning for remote sensing, to representation learning and generative models for general vision. A thread through all of it: **how to pull apart the factors mixed inside a signal or a representation, and understand the training dynamics that shape it.**
@@ -74,4 +76,4 @@ M. Tang, K. Georgiou, H. Qi, et al. · *WACV 2023* · [paper](https://openaccess
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/maofeng-tang-40a5ab276/) · mtang4@vols.utk.edu
+🌐 [maofengggg.github.io](https://maofengggg.github.io) · [LinkedIn](https://www.linkedin.com/in/maofeng-tang-40a5ab276/) · mtang4@vols.utk.edu
